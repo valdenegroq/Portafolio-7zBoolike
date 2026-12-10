@@ -32,7 +32,7 @@ Es mi SMP, y casi todos sus plugins custom los hice yo:
 
 Plugin para Paper 1.21+ en el que estoy trabajando. Lleva un escáner de bytecode, un módulo antimalware (detecta stealers, backdoors, RATs y loaders), un anticheat modular, una IA local para diagnosticar errores y un gestor de placeholders.
 
-### Devil Fruit Tycoon
+### Lanza una fruta del diablo
 
 Juego de Roblox en Luau, parecido a los de lanzar cosas pero con frutas del diablo de One Piece. Tiene mejoras, islas, mascotas, rebirth, rankings, DataStore y monetización con Game Passes y Developer Products. Lo armé con ModuleScripts y validación en el servidor.
 
